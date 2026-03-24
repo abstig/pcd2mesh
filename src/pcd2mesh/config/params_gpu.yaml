@@ -1,0 +1,67 @@
+  # modol_int: 114
+  # #defult -r about passthrough and radiusoutline,
+  # #默认为-r包含了直通滤波和半径滤波，可选操作有-c，-p，-t，-s
+  # #-c为体素滤波与统计滤波的组合
+  # #-t为直通滤波与统计滤波的组合
+  # #-p为半径滤波与体素滤波的组合
+  # #-s为直通滤波与半径滤波与csf滤波的组合
+/:
+  file_directory: "/home/whj/ch_files/auto_driver/map/lio_sam_map/"
+  #读取pcd文件的路径
+
+  save_path: "/home/whj/ch_files/auto_driver/map/lio_sam_map/"
+  #保存ply文件的路径
+
+  mlsradius: 0.05 #0.03
+  #最小二乘平滑处理的k近邻搜索半径
+
+  x: -5 #-1.2
+  #直通滤波z轴上的最小过滤范围
+
+  y: 6
+  #直通滤波z轴上最大的过滤范围
+
+  radius: 0.1
+  #半径滤波中，设置的搜寻临近点的范围半径
+
+  inradius: 10
+  #半径滤波中设置查询点邻域点集小于该数的即删除
+
+  leaf: 0.1
+  #体素滤波的体素方格的边长大小，0.01*0.01*0.01
+
+  meank: 50
+  #设置统计滤波时查询的近邻点数
+
+  stddewmuthresh: 1.0
+  #设置判断是否为离群点的阈值
+
+  resolution: 1.0
+  #设置CSF滤波的分辨率，较高的值会导致更精细的结果，但计算量增加。
+
+  threshold: 3
+  #设置CSF滤波的分类阈值，用于区分地面和非地面点。较高的值会将更多点归类为地面，较低的值则相反。
+
+  rigidness: 0.3
+  #模拟刚性，较高的值会使得布料更难变形，适用于更平坦的地面。
+
+  time_step: 0.65
+  #每次模拟迭代的时间步长。较小的值可以增加模拟的稳定性，但会增加计算时间。
+
+  ksearch: 100 #60
+  #贪婪三角最近邻特征估计的点数
+
+  Mu: 5 #2.5
+  #样本搜索近邻点的最远距离
+
+  nearneighbor: 300 #100
+  #样本中可搜索领域的个数
+
+  gp3radius: 0.8 #0.2
+  #gp3的搜索半径
+
+  dim: 2
+
+  downlimits: -5
+
+  uplimits: 6

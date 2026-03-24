@@ -1,0 +1,8 @@
+prefix=/home/whj/ljx_file/pcd2mesh/install
+
+Name: pcd2mesh
+Description: Description of pcd2mesh
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

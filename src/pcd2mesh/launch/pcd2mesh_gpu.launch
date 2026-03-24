@@ -1,0 +1,5 @@
+<launch>
+    <arg name="param_file" default="$(find pcd2mesh)/config/params_gpu.yaml"/>
+    <node pkg="pcd2mesh" type="pcd2mesh_gpu" name="pcd2mesh_gpu" output="screen" />
+    <rosparam file="$(arg param_file)" command="load" ns="/" />
+</launch>

@@ -1,0 +1,2 @@
+pcd2mesh
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCATKIN_DEVEL_PREFIX=/home/whj/ljx_file/pcd2mesh/devel -DCMAKE_INSTALL_PREFIX=/home/whj/ljx_file/pcd2mesh/install -G Unix Makefiles
