@@ -1,0 +1,6 @@
+<launch>
+    <arg name="param_file" default="$(find pcd2mesh)/config/params.yaml"/>
+    <node pkg="pcd2mesh" type="pcd2mesh" name="pcd2mesh" output="screen">
+        <rosparam file="$(arg param_file)" command="load" />
+    </node>
+</launch>

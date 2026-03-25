@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/opt/ros/noetic/include/**",
+                "/usr/local/pcl-1.13.0/include/**",
+                "/usr/include/**",
+                "/usr/local/include/**",
+                "/usr/local/cuda-11.8/include/**",
+                "/home/whj/ljx_file/pcd2mesh/src/pcd2mesh/lib/**"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
